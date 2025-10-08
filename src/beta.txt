@@ -1,0 +1,2 @@
+public class Beta {}
+System.out.println("hi");
